@@ -1,0 +1,5 @@
+streamlit
+genai
+pymongo
+elevenlabs
+python-dotenv
