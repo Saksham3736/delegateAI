@@ -6,7 +6,6 @@ import json
 class DBHelper:
     
     def __init__(self, db_name='trcs102'):
-        # uri = "mongodb+srv://sakshamkj3736_db_user:Saksham%402415256@training.dqugkt2.mongodb.net/?appName=Training"
         self.client = MongoClient(MONGODB_URI, server_api=ServerApi('1'))
         
         # here database variable saves the databse in which collection needs to be stored
