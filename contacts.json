@@ -1,0 +1,25 @@
+{
+    "contacts": [
+        {
+            "name": "Dhruv Jain",
+            "phone": "+919115933142"
+        },
+        {
+            "name": "Ritish",
+            "phone": "+919114567895"
+        },
+        {
+            "name": "Saar",
+            "phone": "+919115945632"
+        },
+        {
+            "name": "Shiva",
+            "phone": "+919112456398"
+        },
+        {
+            "name": "Sahil",
+            "phone": "+9191159331489"
+        }
+
+    ]
+}
