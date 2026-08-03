@@ -16,6 +16,7 @@ def save_task(task):
     result = (
         f"Task saved successfully as **pending** \n\n",
         f"**Action** {task['action']} \n\n",
+        f"**Name** {task['name']} \n\n",
         f"**Title** {task['title']} \n\n",
         f"**Description** {task['description']} \n\n"
     )
@@ -35,6 +36,10 @@ tool_function = types.FunctionDeclaration(
             "description": {
                 "type": "string",
                 "description": "Description of the task",
+            },
+            "name": {
+                "type": "string",
+                "description": "Name of the person to whom task is assigned",
             },
             "action": {
                 "type": "string",

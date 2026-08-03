@@ -1,11 +1,19 @@
 from pymongo import MongoClient
 from pymongo.server_api import ServerApi
 from config import MONGODB_URI
+from config import DB_NAME
 import json
+
+# databse references to perform direct CRUD operations
+mongo_client = MongoClient(MONGODB_URI, server_api=ServerApi('1'))
+db = mongo_client[DB_NAME]
+tasks_collection = db['tasks']
+contacts_collection = db['contacts']
 
 class DBHelper:
     
-    def __init__(self, db_name='trcs102'):
+    def __init__(self, db_name=DB_NAME):
+        
         self.client = MongoClient(MONGODB_URI, server_api=ServerApi('1'))
         
         # here database variable saves the databse in which collection needs to be stored
